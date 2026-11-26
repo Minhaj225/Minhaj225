@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=minhaj225&label=Profile%20views&color=0e75b6&style=flat" alt="minhaj225" /> </p>
 
-- 🌱 I’m currently learning **Machine Learning**
+- 🌱 I’m currently learning **AI Engineering Concepts**
 
 - 👨‍💻 All of my projects are available at [Portfolio](https://minhajps.vercel.app/)
 
@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **minhajps25@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Gj2YSfhsA6qIzqQXi9XXH0J5Fb_FetGQ/view?usp=sharing](https://drive.google.com/file/d/1Gj2YSfhsA6qIzqQXi9XXH0J5Fb_FetGQ/view?usp=sharing)
+- 📄 Know about my experiences [https://www.linkedin.com/in/minhajps](https://www.linkedin.com/in/minhajps)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
