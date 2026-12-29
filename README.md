@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **AI Engineering Concepts**
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://minhajps.vercel.app/)
+- 👨‍💻 All of my projects are available at [Portfolio](https://www.minhajps.dev)
 
 - 💬 Ask me about **React, SQL, Express**
 
